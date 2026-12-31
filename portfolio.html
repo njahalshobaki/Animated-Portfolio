@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معرض أعمالي</title>
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+
+    <!-- شريط التنقل -->
+    <nav class="navbar">
+        <a class="brand" href="#home">معرض أعمالي</a>
+        <ul class="nav-links">
+            <li><a class="nav-link" href="#home">الرئيسية</a></li>
+            <li><a class="nav-link" href="#skills">المهارات</a></li>
+            <li><a class="nav-link" href="#projects">المشاريع</a></li>
+            <li><a class="nav-link" href="#contact">تواصل معي</a></li>
+        </ul>
+    </nav>
+
+    <!-- القسم الرئيسي -->
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <p class="hero-greeting">مرحباً، أنا</p>
+            <h1 class="hero-title">اسمك هنا</h1>
+            <p class="hero-subtitle">مطوّر واجهات أمامية (Front-End)</p>
+            <p class="hero-text">أصمم تجارب ويب جميلة ومتجاوبة ومتحركة باستخدام تقنيات CSS الحديثة.</p>
+            <div class="hero-actions">
+                <a class="btn btn-primary" href="#projects">شاهد أعمالي</a>
+                <a class="btn btn-outline" href="#contact">تواصل معي</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- المهارات -->
+    <section class="skills-section" id="skills">
+        <h2 class="section-title">مهاراتي</h2>
+        <p class="section-sub">التقنيات والأدوات التي أعمل بها</p>
+
+        <div class="skills-grid">
+            <article class="skill-card">
+                <div class="skill-icon" aria-hidden="true">🖥️</div>
+                <h3>HTML5</h3>
+                <p>وسوم دلالية وإمكانية الوصول</p>
+            </article>
+            <article class="skill-card">
+                <div class="skill-icon" aria-hidden="true">🎨</div>
+                <h3>CSS3</h3>
+                <p>Grid، Flexbox، الحركات</p>
+            </article>
+            <article class="skill-card">
+                <div class="skill-icon" aria-hidden="true">⚡</div>
+                <h3>JavaScript</h3>
+                <p>ES6+، والتعامل مع DOM</p>
+            </article>
+            <article class="skill-card">
+                <div class="skill-icon" aria-hidden="true">🛠️</div>
+                <h3>Git &amp; GitHub</h3>
+                <p>إدارة الإصدارات والعمل الجماعي</p>
+            </article>
+            <article class="skill-card">
+                <div class="skill-icon" aria-hidden="true">📱</div>
+                <h3>التصميم المتجاوب</h3>
+                <p>البدء بتصميم الهاتف أولاً</p>
+            </article>
+            <article class="skill-card">
+                <div class="skill-icon" aria-hidden="true">🌟</div>
+                <h3>Bootstrap</h3>
+                <p>بناء الواجهات بسرعة</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- المشاريع -->
+    <section class="projects-section" id="projects">
+        <h2 class="section-title">مشاريعي</h2>
+        <p class="section-sub">بعض أعمالي الحديثة</p>
+
+        <div class="projects-grid">
+            <article class="project-card">
+                <img src="project-1.svg" alt="لقطة من لوحة تحكم متجر إلكتروني تعرض رسوماً بيانية">
+                <div class="project-overlay">
+                    <h3>لوحة تحكم متجر إلكتروني</h3>
+                    <a class="btn btn-primary" href="#">عرض</a>
+                </div>
+                <div class="project-info">
+                    <h3>لوحة تحكم متجر إلكتروني</h3>
+                    <p>HTML، CSS، JavaScript</p>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <img src="project-2.svg" alt="رسم لتطبيق طقس يعرض شمساً وغيمة">
+                <div class="project-overlay">
+                    <h3>تطبيق الطقس</h3>
+                    <a class="btn btn-primary" href="#">عرض</a>
+                </div>
+                <div class="project-info">
+                    <h3>تطبيق الطقس</h3>
+                    <p>JavaScript، الربط مع API</p>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <img src="project-3.svg" alt="رسم لهاتف يعرض صفحة تعريفية لتطبيق جوال">
+                <div class="project-overlay">
+                    <h3>صفحة تعريفية لتطبيق جوال</h3>
+                    <a class="btn btn-primary" href="#">عرض</a>
+                </div>
+                <div class="project-info">
+                    <h3>صفحة تعريفية لتطبيق جوال</h3>
+                    <p>HTML، CSS، Bootstrap</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- التواصل -->
+    <section class="contact-section" id="contact">
+        <h2 class="section-title">تواصل معي</h2>
+        <p class="section-sub">لا تتردد في التواصل معي للتعاون أو لمجرد دردشة ودية</p>
+        <ul class="contact-links">
+            <li><a class="nav-link" href="mailto:student@example.com">البريد الإلكتروني</a></li>
+            <li><a class="nav-link" href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a class="nav-link" href="https://www.linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a class="nav-link" href="https://twitter.com/yourusername" target="_blank" rel="noopener noreferrer">Twitter</a></li>
+        </ul>
+    </section>
+
+    <footer class="site-footer">
+        <p>صُمّم بحركات CSS خالصة | جامعة الأقصى - تصميم وإدارة مواقع الإنترنت 1</p>
+    </footer>
+
+</body>
+</html>
